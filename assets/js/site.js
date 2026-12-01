@@ -1,10 +1,10 @@
-/* Jidi Bio — static catalog interactions: instant search, pack selection, inquiry routing. */
+/* Argolyn Bioscience — static catalog interactions: instant search, pack selection, inquiry routing. */
 (function () {
   "use strict";
 
-  var WA_NUMBER = "8615866781826";
-  var EMAIL = "info@jidi.com";
-  var CATALOG = window.JIDI_CATALOG || { products: [], categories: [] };
+  var WA_NUMBER = "19198064634";
+  var EMAIL = "info@argolyn.com";
+  var CATALOG = window.ARGOLYN_CATALOG || { products: [], categories: [] };
 
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
@@ -275,7 +275,7 @@
       function inquiryText() {
         var pack = selectedPack();
         var lines = [
-          "Jidi Bio — research reagent inquiry",
+          "Argolyn Bioscience — research reagent inquiry",
           "Product: " + product.name,
           "CAS: " + product.cas,
           "Catalog no.: " + product.catalog,
@@ -373,9 +373,9 @@
     function message() {
       var lines = [];
       if (mode === "contact") {
-        lines.push("Jidi Bio — general inquiry");
+        lines.push("Argolyn Bioscience — general inquiry");
       } else {
-        lines.push("Jidi Bio — custom synthesis / bulk inquiry");
+        lines.push("Argolyn Bioscience — custom synthesis / bulk inquiry");
       }
       var name = formValue(form, "name");
       var email = formValue(form, "email");
@@ -407,7 +407,7 @@
 
     function update() {
       var text = message();
-      var subject = mode === "contact" ? "General research reagent inquiry — Jidi Bio" : "Custom peptide synthesis / bulk inquiry — Jidi Bio";
+      var subject = mode === "contact" ? "General research reagent inquiry — Argolyn Bioscience" : "Custom peptide synthesis / bulk inquiry — Argolyn Bioscience";
       if (wa) wa.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
       if (mail) mail.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(text);
       if (preview) preview.textContent = text;

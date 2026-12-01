@@ -50,7 +50,7 @@
   <rect x="96" y="196" width="168" height="186" rx="2" fill="#ffffff" stroke="#c4d6dd"/>
   <rect x="96" y="196" width="168" height="8" fill="#5b5f8c"/>
   <rect x="96" y="204" width="168" height="1.5" fill="#d9a36f"/>
-  <text x="106" y="221" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#082c47">JIDI BIO</text>
+  <text x="106" y="221" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#082c47">ARGOLYN</text>
   <text x="106" y="231" font-family="Consolas, monospace" font-size="4.2" letter-spacing=".4" fill="#6a7f89">RESEARCH REAGENT</text>
   <line x1="106" y1="240" x2="254" y2="240" stroke="#d6e1e5"/>
   <text x="180" y="270" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" fill="#10232f">Orexin B</text>
@@ -63,5 +63,5 @@
   <text x="180" y="376" text-anchor="middle" font-family="Consolas, monospace" font-size="3.8" fill="#8fa4ae"></text>
   <!-- bottom marks -->
   <text x="24" y="521" font-family="Consolas, monospace" font-size="5" fill="#082c47" opacity=".55">RUO</text>
-  <text x="336" y="521" text-anchor="end" font-family="Consolas, monospace" font-size="4.5" fill="#082c47" opacity=".45">JIDI-BIO</text>
+  <text x="336" y="521" text-anchor="end" font-family="Consolas, monospace" font-size="4.5" fill="#082c47" opacity=".45">ARGOLYN</text>
 </svg>

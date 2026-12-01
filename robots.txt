@@ -1,5 +1,5 @@
-# Jidi Bio / Jidi Peptides
-# Canonical host: https://jidi.com
+# Argolyn Bioscience
+# Canonical host: https://argolyn.com
 User-agent: *
 Allow: /
 Disallow: /404.html
@@ -31,4 +31,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://jidi.com/sitemap.xml
+Sitemap: https://argolyn.com/sitemap.xml
