@@ -12,7 +12,22 @@
     return String(value == null ? "" : value).toLowerCase().replace(/[^a-z0-9]+/g, "");
   }
   function money(value) {
-    return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(Number(value));
+    var n = Number(value);
+    var digits = Number.isInteger(n) ? 0 : 2;
+    return new Intl.NumberFormat("en-US", {
+      style: "currency",
+      currency: "USD",
+      minimumFractionDigits: digits,
+      maximumFractionDigits: digits
+    }).format(n);
+  }
+  function money2(value) {
+    return new Intl.NumberFormat("en-US", {
+      style: "currency",
+      currency: "USD",
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    }).format(Number(value));
   }
   function packLabel(pack) {
     return "10 × " + pack.mg + " mg vials";
@@ -293,7 +308,7 @@
         var text = inquiryText();
         var pack = selectedPack();
         if (priceEl) priceEl.textContent = money(pack.price);
-        if (perVialEl) perVialEl.textContent = money(pack.price / 10) + " / vial";
+        if (perVialEl) perVialEl.textContent = money2(pack.price / 10) + " / vial";
         if (skuEl) skuEl.textContent = pack.sku;
         if (priceNoteEl) priceNoteEl.textContent = "Pack: 10 × " + pack.mg + " mg vials" + (pack.ratio ? " (" + pack.ratio + " mg)" : "");
         if (waLink) waLink.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
