@@ -1,4 +1,4 @@
-/* Argolyn Bioscience — static catalog interactions: instant search, pack selection, inquiry routing. */
+/* Argolyn Bioscience Inc. — static catalog interactions: instant search, pack selection, inquiry routing. */
 (function () {
   "use strict";
 
@@ -290,7 +290,7 @@
       function inquiryText() {
         var pack = selectedPack();
         var lines = [
-          "Argolyn Bioscience — research reagent inquiry",
+          "Argolyn Bioscience Inc. — research reagent inquiry",
           "Product: " + product.name,
           "CAS: " + product.cas,
           "Catalog no.: " + product.catalog,
@@ -388,9 +388,9 @@
     function message() {
       var lines = [];
       if (mode === "contact") {
-        lines.push("Argolyn Bioscience — general inquiry");
+        lines.push("Argolyn Bioscience Inc. — general inquiry");
       } else {
-        lines.push("Argolyn Bioscience — custom synthesis / bulk inquiry");
+        lines.push("Argolyn Bioscience Inc. — custom synthesis / bulk inquiry");
       }
       var name = formValue(form, "name");
       var email = formValue(form, "email");
@@ -422,7 +422,7 @@
 
     function update() {
       var text = message();
-      var subject = mode === "contact" ? "General research reagent inquiry — Argolyn Bioscience" : "Custom peptide synthesis / bulk inquiry — Argolyn Bioscience";
+      var subject = mode === "contact" ? "General research reagent inquiry — Argolyn Bioscience Inc." : "Custom peptide synthesis / bulk inquiry — Argolyn Bioscience Inc.";
       if (wa) wa.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
       if (mail) mail.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(text);
       if (preview) preview.textContent = text;

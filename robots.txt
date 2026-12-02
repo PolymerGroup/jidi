@@ -1,4 +1,4 @@
-# Argolyn Bioscience
+# Argolyn Bioscience Inc.
 # Canonical host: https://argolyn.com
 User-agent: *
 Allow: /

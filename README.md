@@ -1,6 +1,6 @@
-# Argolyn Bioscience
+# Argolyn Bioscience Inc.
 
-Static corporate and research-reference site for **Argolyn Bioscience, Inc.**, a peptide drug discovery company founded in 2002 and based in Durham, North Carolina.
+Static corporate and research-reference site for **Argolyn Bioscience Inc.**, a privately held biopharmaceutical company founded in 2002 and based in Durham, North Carolina, discovering peptide drug candidates through non-natural amino-acid substitution.
 
 - Canonical domain: **https://argolyn.com**
 - GitHub repository: **https://github.com/PolymerGroup/jidi**
@@ -39,6 +39,6 @@ When DNS is ready, attach `argolyn.com` as the Worker custom domain and redirect
 
 ## Notes
 
-- Argolyn Bioscience is a preclinical peptide discovery company. ABS201 and ABS212 are research programs, not approved medicines.
+- Argolyn Bioscience Inc. is a preclinical peptide discovery company. ABS201 and ABS212 are research programs, not approved medicines.
 - Analytical traces shown on catalog pages are representative method illustrations; batch-specific data is reported separately.
 - Catalog entries are supplied for laboratory research use only.

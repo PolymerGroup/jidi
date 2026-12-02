@@ -1,11 +1,11 @@
-# Argolyn Bioscience
+# Argolyn Bioscience Inc.
 
-> Argolyn Bioscience, Inc. is a peptide drug discovery company founded in 2002 and based in Durham, North Carolina, USA. Its platform substitutes arginine and lysine with non-natural amino acids to improve peptide stability, bioavailability and receptor selectivity. Lead preclinical programs are ABS201 for schizophrenia and ABS212 for pain. Canonical site: https://argolyn.com.
+> Argolyn Bioscience Inc. is a privately held biopharmaceutical company founded in 2002 and based in Durham, North Carolina, USA. It discovers and develops novel peptide drug candidates for psychosis, pain and other serious disorders using non-natural amino-acid substitution at arginine and lysine positions. Its lead preclinical program is ABS201 for schizophrenia, with ABS212 investigated for pain. Canonical site: https://argolyn.com.
 
 ## Entity facts
 
-- Legal name: Argolyn Bioscience, Inc.
-- Brand: Argolyn Bioscience
+- Legal name: Argolyn Bioscience Inc.
+- Brand: Argolyn Bioscience Inc.
 - Website: https://argolyn.com
 - Email: info@argolyn.com
 - Phone / WhatsApp: +1 919-806-4634
